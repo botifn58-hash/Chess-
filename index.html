@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Schachbrett</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22><text y=%22.9em%22 font-size=%2290%22>♟</text></svg>" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app">
+      <header class="topbar">
+        <div>
+          <p class="eyebrow">PARTIE</p>
+          <h1>Schachbrett</h1>
+        </div>
+        <button class="reset-button" id="resetButton" type="button" aria-label="Spiel zurücksetzen">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M20 11a8.1 8.1 0 1 1-2.3-5.7L20 7.6M20 3v4.6h-4.6" />
+          </svg>
+          Neu starten
+        </button>
+      </header>
+
+      <section class="game" aria-label="Schachspiel">
+        <aside class="player player-black">
+          <span class="avatar">♚</span>
+          <div>
+            <p>Schwarz</p>
+            <strong id="blackStatus">Am Zug</strong>
+          </div>
+        </aside>
+
+        <div class="board-wrap">
+          <div class="coordinates coordinates-files" aria-hidden="true">
+            <span>a</span><span>b</span><span>c</span><span>d</span>
+            <span>e</span><span>f</span><span>g</span><span>h</span>
+          </div>
+          <div class="coordinates coordinates-ranks" aria-hidden="true">
+            <span>8</span><span>7</span><span>6</span><span>5</span>
+            <span>4</span><span>3</span><span>2</span><span>1</span>
+          </div>
+          <div class="board" id="board" role="grid" aria-label="Schachbrett"></div>
+        </div>
+
+        <aside class="player player-white">
+          <span class="avatar">♔</span>
+          <div>
+            <p>Weiß</p>
+            <strong id="whiteStatus">Nächster Zug</strong>
+          </div>
+        </aside>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
