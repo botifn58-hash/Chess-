@@ -35,6 +35,32 @@ body {
   margin-bottom: 18px;
 }
 
+.controls {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.level-control {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--muted);
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.level-control select {
+  border: 1px solid #dad8d1;
+  border-radius: 999px;
+  padding: 10px 32px 10px 12px;
+  color: var(--ink);
+  background: rgba(255, 255, 255, 0.72);
+  font: inherit;
+  font-weight: 800;
+  cursor: pointer;
+}
+
 .eyebrow {
   margin: 0 0 3px;
   color: #9a7d55;
@@ -282,6 +308,20 @@ h1 {
 
   .topbar {
     margin-bottom: 12px;
+  }
+
+  .controls {
+    gap: 6px;
+  }
+
+  .level-control > span {
+    display: none;
+  }
+
+  .level-control select {
+    max-width: 118px;
+    padding: 9px 24px 9px 9px;
+    font-size: 12px;
   }
 
   .reset-button {

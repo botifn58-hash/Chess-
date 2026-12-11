@@ -14,12 +14,29 @@
           <p class="eyebrow">PARTIE</p>
           <h1>Schachbrett</h1>
         </div>
-        <button class="reset-button" id="resetButton" type="button" aria-label="Spiel zurücksetzen">
-          <svg viewBox="0 0 24 24" aria-hidden="true">
-            <path d="M20 11a8.1 8.1 0 1 1-2.3-5.7L20 7.6M20 3v4.6h-4.6" />
-          </svg>
-          Neu starten
-        </button>
+        <div class="controls">
+          <label class="level-control" for="levelSelect">
+            <span>Bot-Level</span>
+            <select id="levelSelect" aria-label="Bot Elo-Stufe">
+              <option value="200">1 · 200 Elo</option>
+              <option value="400">2 · 400 Elo</option>
+              <option value="600">3 · 600 Elo</option>
+              <option value="800">4 · 800 Elo</option>
+              <option value="1000">5 · 1000 Elo</option>
+              <option value="1200">6 · 1200 Elo</option>
+              <option value="1400">7 · 1400 Elo</option>
+              <option value="1600">8 · 1600 Elo</option>
+              <option value="1800">9 · 1800 Elo</option>
+              <option value="2000">10 · 2000 Elo</option>
+            </select>
+          </label>
+          <button class="reset-button" id="resetButton" type="button" aria-label="Spiel zurücksetzen">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M20 11a8.1 8.1 0 1 1-2.3-5.7L20 7.6M20 3v4.6h-4.6" />
+            </svg>
+            Neu starten
+          </button>
+        </div>
       </header>
 
       <section class="game" aria-label="Schachspiel">
